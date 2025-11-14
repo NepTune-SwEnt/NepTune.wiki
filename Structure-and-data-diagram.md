@@ -1,5 +1,5 @@
 # Structure diagram
-<img width="3489" height="3104" alt="structure diagram v2" src="https://github.com/user-attachments/assets/a321784a-720e-4835-a22b-befd874f39f9" />
+![structure diagram](docs/images/Structure diagram.png)
 
 # User data diagram
 <img width="1295" height="609" alt="image" src="https://github.com/user-attachments/assets/f3a3ef0b-02a8-4ee8-bfae-1f6497a2b193" />
