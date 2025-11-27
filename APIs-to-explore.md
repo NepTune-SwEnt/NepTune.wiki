@@ -39,6 +39,8 @@
 - **WorkManager** (uploads/exports when app isn’t foreground)
 - **Kotlin Coroutines/Flow** (async, progress)
 
+# Color Picker
+- `HarmonyColorPicker` from [GoDaddy](https://github.com/godaddy/compose-color-picker) (color picker)
 
 
 Notes : Be careful with the waveform handling when chopping samples, because we'll probably go from api to api 
