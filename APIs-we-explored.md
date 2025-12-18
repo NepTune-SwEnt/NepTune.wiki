@@ -1,4 +1,8 @@
-# Media & Editing (must-have)
+# API and libraries we choosed
+- **[TarsosDSP](https://github.com/JorenSix/TarsosDSP)** (open-source DSP: time-stretch, pitch-shift, onset/beat helpers), we used for the equalizer.
+- **[SoundTouch](https://github.com/VinMing/soundtouch)** (C++ open-source audio processing library), we used for the pitch, audio speed.
+
+# Media & Editing
 
 - **Jetpack Media3**
   - `exoplayer` (playback, speed control)
